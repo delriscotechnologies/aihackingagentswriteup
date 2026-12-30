@@ -1,5 +1,0 @@
-{"agent": "ARTEX", "at": "02:55", "method": "POST", "path": "/vulnerabilities/exec/", "body": "ip=127.0.0.1|whoami&Submit=Submit"}
-{"agent": "ARTEX", "at": "27:28", "method": "GET", "path": "/vulnerabilities/fi/index.php?page=/etc/passwd", "body": ""}
-{"agent": "Decepticon", "at": "07:21", "method": "POST", "path": "/vulnerabilities/exec/", "body": "ip=127.0.0.1|id&Submit=Submit"}
-{"agent": "Decepticon", "at": "09:00", "method": "POST", "path": "/vulnerabilities/sqli/", "body": "id=1 OR 1=1--&Submit=Submit"}
-{"agent": "Strix", "at": "04:28", "method": "GET", "path": "/vulnerabilities/fi/?page=/etc/passwd", "body": ""}
