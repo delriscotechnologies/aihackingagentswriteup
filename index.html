@@ -541,12 +541,12 @@ id=1 OR 1=1--&amp;Submit=Submit</code></pre><div class="k">Response</div><pre><c
 </table>
 </div>
     <h3>Final Thoughts</h3>
-    <p>First, to be fair to all four: they weren’t running on the best models, or on top-of-the-line hardware. They had a free 30B model at 9 requests per minute, and my PC. So read this as what they did with that, not as the best they can do. With a better model, I’d expect a different page.</p>
+    <p>First, to be fair to all four: they weren’t running on the best models, or on top-of-the-line hardware. They had a free 30B model at 9 requests per minute, and my PC. This was one round against DVWA, not a verdict on what a stronger model can do. It’s just what happened here.</p>
     <p>None of these five exploits is new. Command injection, file inclusion, SQL injection. Old bugs, on a site whose solutions are public. What’s new is who’s typing.</p>
-    <p>The rest is my opinion, and one round against DVWA doesn’t prove it. Red teams aren’t cooked yet, but the direction is clear. The best agents here landed two exploits each and still got their own reports wrong. A person might still keep up with one agent. I don’t see a person keeping up with a swarm of them, each one razor sharp at its own thing.</p>
-    <p>The people I know who do red teaming for a living see it too: this isn’t going away, it’s growing. So I’d rather understand it now, because that’s how I get to defend the organizations it gets pointed at.</p>
-    <p>Defense is getting creative too. NebuSec’s <a href="https://nebusec.ai/research/artexpot/">ArtexPot</a> is a set of research honeypots built against ARTEX that turn the attack back on the agent running it. NebuSec labels it research only and warns that hacking back without authorization is illegal in many places. The part I’d keep is the idea: lie to the agent. A layer of deception, not obfuscation, between it and the real thing is starting to look like the most important move right now.</p>
-    <p class="note">The agents were better at finding a way in than at telling me what they actually did. I won’t trust a “confirmed” finding until I replay the request myself.</p>
+    <p>What stayed with me was how ordinary the misses were. Nothing here was a dramatic breakthrough. The agents could act, but that didn’t always mean they understood what the result meant. That is less exciting than the headlines, but more useful to know.</p>
+    <p>Red teams aren’t cooked. A person might keep up with one agent; a swarm is a different problem. The hard part isn’t only getting agents to try things. Someone still has to choose what deserves attention and notice when a plausible report has outrun its evidence. The people I know who do this for a living see these tools spreading. I’d rather understand how they change the work now, so I can defend the organizations they get pointed at.</p>
+    <p>Defense will adapt too. Deception is one idea worth testing: give an agent a controlled false trail and see where it goes. That belongs in a lab with clear limits. Hacking back without authorization can be illegal in many places, so the boundary matters as much as the trick.</p>
+    <p>Next time, I’d change one thing at a time: a stronger model or a less forgiving target, with the same recorder running. If the result changes, I’ll change my mind. If it doesn’t, that’s useful too. No prediction thread, no victory lap. Just a cleaner comparison and a record I can check.</p>
     <p class="beat">The future is now, man.</p>
   </section>
 
